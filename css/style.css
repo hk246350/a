@@ -20,6 +20,14 @@ body {
     justify-content: center;
     box-shadow: 0 4px 15px rgba(124,75,56,0.3);
 }
+
+ .banner h1 img {
+            width: 60px; 
+            height: 60px;
+            vertical-align: middle;
+            margin-right: 12px;
+        }
+
 .banner h1 {
     color: #fff;
     font-size: 36px;
